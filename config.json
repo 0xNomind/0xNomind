@@ -1,0 +1,16 @@
+{
+  "login": "0xNomind",
+  "displayName": "0xNOMIND",
+  "class": "Chain Builder",
+  "tagline": "On-chain games · Trading bots · AI agents",
+  "intro": "Hi, I'm 0xNomind. I build on-chain games, trading bots and AI agents, and I ship them fast.",
+  "ignoreLanguages": [],
+  "quests": [
+    { "repo": "kail", "tag": "GAME", "blurb": "Fishing game with an on-chain NEAR economy. NPC boats run their own accounts." },
+    { "repo": "precog", "tag": "AGENT", "blurb": "Hermes Agent plugin that learns failed-then-fixed commands and fixes them before they run again." },
+    { "repo": "omnibook-taker-bot", "tag": "BOT", "blurb": "Risk-managed taker bot for Bitcoin up/down binaries. Quarter-Kelly sizing and loss stops." },
+    { "repo": "btc-race-bot", "tag": "BOT", "blurb": "cbBTC/USDC paper-trading bot with sliced entries, a trailing stop and a bounce re-entry." },
+    { "repo": "sokoban-solver-20261121", "tag": "SOLVER", "title": "Sokoban-solver", "blurb": "Push-optimal, room-by-room Sokoban solver, built for a make.fun bounty." },
+    { "repo": "tiny-sheet-eval", "tag": "TOOL", "blurb": "Compact thunk-based spreadsheet evaluator in TypeScript, zero dependencies." }
+  ]
+}
