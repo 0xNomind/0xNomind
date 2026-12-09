@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="Player stats: level 4, 156 contributions all-time">
+  <img src="assets/stats.svg" width="100%" alt="Player stats: level 4, 157 contributions all-time">
 </p>
 
 <p align="center">
